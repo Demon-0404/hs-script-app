@@ -269,7 +269,7 @@ class CommonCardAction : CardAction(false, true) {
     override fun execChooseOne(index: Int): Boolean {
         val gameRect = GameUtil.getChooseOneCardRect(index)
         if (gameRect.isValid()) {
-            gameRect.lClick()
+            gameRect.lClick(false)
             return true
         }
         return false
